@@ -1,4 +1,4 @@
-import { Grid } from "antd";
+import {Grid, GridColumn } from "@progress/kendo-react-grid";
 import React, { useState } from "react";
 
 const CompaniesGrid = () => {
